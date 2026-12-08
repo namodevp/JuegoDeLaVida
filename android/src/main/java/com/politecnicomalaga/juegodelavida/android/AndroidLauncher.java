@@ -1,10 +1,10 @@
-package com.politecnicomalaga.JuegoDeLaVida.android;
+package com.politecnicomalaga.juegodelavida.android;
 
 import android.os.Bundle;
 
 import com.badlogic.gdx.backends.android.AndroidApplication;
 import com.badlogic.gdx.backends.android.AndroidApplicationConfiguration;
-import com.politecnicomalaga.JuegoDeLaVida.Main;
+import com.politecnicomalaga.juegodelavida.Main;
 
 /** Launches the Android application. */
 public class AndroidLauncher extends AndroidApplication {

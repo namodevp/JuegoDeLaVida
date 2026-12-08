@@ -1,4 +1,4 @@
-package com.politecnicomalaga.JuegoDeLaVida;
+package com.politecnicomalaga.juegodelavida;
 
 import com.badlogic.gdx.ApplicationAdapter;
 

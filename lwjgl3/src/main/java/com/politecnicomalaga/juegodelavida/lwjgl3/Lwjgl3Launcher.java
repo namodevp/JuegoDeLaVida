@@ -1,10 +1,10 @@
-package com.politecnicomalaga.JuegoDeLaVida.lwjgl3;
+package com.politecnicomalaga.juegodelavida.lwjgl3;
 
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import com.badlogic.gdx.scenes.scene2d.utils.UIUtils;
 import org.lwjgl.glfw.GLFW;
-import com.politecnicomalaga.JuegoDeLaVida.Main;
+import com.politecnicomalaga.juegodelavida.Main;
 
 /** Launches the desktop (LWJGL3) application. */
 public class Lwjgl3Launcher {
